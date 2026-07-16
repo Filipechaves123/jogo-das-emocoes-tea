@@ -23,5 +23,5 @@ Certifique-se de ter o **Python 3** instalado em sua máquina.
 
 ### 1. Clonar o repositório
 ```bash
-git clone [https://github.com/SEU_USUARIO/NOME_DO_REPOSITORIO.git](https://github.com/SEU_USUARIO/NOME_DO_REPOSITORIO.git)
+git clone [https://github.com/Filipechaves12/jogo-das-emocoes-tea.git](https://github.com/Filipechaves12/jogo-das-emocoes-tea.git)
 cd NOME_DO_REPOSITORIO
